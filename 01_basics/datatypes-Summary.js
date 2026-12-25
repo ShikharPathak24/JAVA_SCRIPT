@@ -32,3 +32,16 @@ const myFunction = function() {
 };
 console.log(typeof bigNumber); //undefined
 
+
+//******************************************* */
+
+
+// Stack (Primitive), Heap (Non-Primitive)
+
+let myYoutubename = "hiteshchoudharydotcom"
+
+let anothername = myYoutubename
+anothername = "chaiaurcode"
+
+console.log(myYoutubename);//hiteshchoudharydotcom
+console.log(anothername); //chaiaurcode
