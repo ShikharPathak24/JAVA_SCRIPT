@@ -45,3 +45,15 @@ anothername = "chaiaurcode"
 
 console.log(myYoutubename);//hiteshchoudharydotcom
 console.log(anothername); //chaiaurcode
+
+let userOne = {
+    email: "user@google.com",
+    upt: "user@ybl"
+}
+
+let userTwo = userOne
+
+userTwo.email = "shikhar@google.com"
+console.log(userOne.email); //"shikhar@google.com"
+console.log(userTwo.email); //"shikhar@google.com"
+    
